@@ -1,0 +1,7 @@
+{
+  "name": "Dorm Chef - Instant College Recipes",
+  "description": "Upload a photo of your fridge or pantry ingredients and get an instant, super easy college-friendly recipe in under 30 minutes!",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
